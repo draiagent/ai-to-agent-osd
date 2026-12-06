@@ -26,25 +26,30 @@
 | 09 | [從視覺代理工程，走向自主協作決策](assets/cards/OSD-09.png) |
 | 10 | [未來的競爭力，不只是使用 AI，而是管理 AI](assets/cards/OSD-10.png) |
 
-![01 AI 模型越強、Agent 越多，效率就越高嗎？](assets/cards/OSD-01.png)
+<p align="center">
+  <img src="assets/cards/OSD-01.png" alt="01 AI 模型越強、Agent 越多，效率就越高嗎？" width="49%">
+  <img src="assets/cards/OSD-02.png" alt="02 會思考的負責規劃，會做事的負責執行" width="49%">
+</p>
 
-![02 會思考的負責規劃，會做事的負責執行](assets/cards/OSD-02.png)
+<p align="center">
+  <img src="assets/cards/OSD-03.png" alt="03 任務可以拆分，就讓 Agent 分工協作" width="49%">
+  <img src="assets/cards/OSD-04.png" alt="04 成功的工作流程，不應該每次重新設計" width="49%">
+</p>
 
-![03 任務可以拆分，就讓 Agent 分工協作](assets/cards/OSD-03.png)
+<p align="center">
+  <img src="assets/cards/OSD-05.png" alt="05 Agent 越多，不代表成本越低" width="49%">
+  <img src="assets/cards/OSD-06.png" alt="06 如何選擇正確的 Agent 協作架構？" width="49%">
+</p>
 
-![04 成功的工作流程，不應該每次重新設計](assets/cards/OSD-04.png)
+<p align="center">
+  <img src="assets/cards/OSD-07.png" alt="07 如何讓 Agent 自主選擇協作架構？" width="49%">
+  <img src="assets/cards/OSD-08.png" alt="08 三個實測案例，如何進行決策判斷？" width="49%">
+</p>
 
-![05 Agent 越多，不代表成本越低](assets/cards/OSD-05.png)
-
-![06 如何選擇正確的 Agent 協作架構？](assets/cards/OSD-06.png)
-
-![07 如何讓 Agent 自主選擇協作架構？](assets/cards/OSD-07.png)
-
-![08 三個實測案例，如何進行決策判斷？](assets/cards/OSD-08.png)
-
-![09 從視覺代理工程，走向自主協作決策](assets/cards/OSD-09.png)
-
-![10 未來的競爭力，不只是使用 AI，而是管理 AI](assets/cards/OSD-10.png)
+<p align="center">
+  <img src="assets/cards/OSD-09.png" alt="09 從視覺代理工程，走向自主協作決策" width="49%">
+  <img src="assets/cards/OSD-10.png" alt="10 未來的競爭力，不只是使用 AI，而是管理 AI" width="49%">
+</p>
 
 ## 教學與驗收
 
