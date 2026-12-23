@@ -55,6 +55,17 @@
 
 [判斷指南與課堂練習](docs/method.md)說明三種機制。[每週校稿決策單](examples/proofreading.md)示範如何寫下選型依據、交接物與退回條件；[雙人解說影片](examples/video.md)延伸到製片交接。讀者能從任務條件推回選型理由，並指出誰驗收哪一份成果，即可完成練習。這是可直接閱讀及填寫的教材，無須安裝程式。
 
+## VAE 系列專案
+
+| Repository | 核心定位 | 解決問題 |
+|---|---|---|
+| [ai-to-agent-vae](https://github.com/draiagent/ai-to-agent-vae) | VAE 核心方法論 | 如何設計 Agent 工程？ |
+| [ai-to-agent-vae-framework](https://github.com/draiagent/ai-to-agent-vae-framework) | VAE 通用工程框架 | 如何建立完整工程架構？ |
+| [ai-to-agent-vae-hybrid](https://github.com/draiagent/ai-to-agent-vae-hybrid) | VAE 混合式協作工程 | 如何實現雲地互補與資源配置？ |
+| [ai-to-agent-osd](https://github.com/draiagent/ai-to-agent-osd) | 多 Agent 協作決策模型 | 如何選擇協作模式？ |
+| [ai-to-agent-re-agent](https://github.com/draiagent/ai-to-agent-re-agent) | 工作流程拆解與重組 | 如何優化現有工作流程？ |
+| [ai-to-agent-output-review](https://github.com/draiagent/ai-to-agent-output-review) | 獨立驗收與品質管理 | 如何確保交付成果符合需求？ |
+
 ## 版本與使用條款
 
 [更新紀錄](CHANGELOG.md) · [發布說明與 GitHub About](docs/release.md) · [參與修訂](CONTRIBUTING.md) · [授權（保留所有權利）](LICENSE)
